@@ -1,0 +1,1 @@
+# screenshot-scroll-extension
